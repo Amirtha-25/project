@@ -1,0 +1,85 @@
+.page {
+  padding: 25px;
+}
+
+.menu a {
+  display: block;
+  margin: 10px 0;
+  font-weight: bold;
+  color: #1e7e34;
+}
+
+.card {
+  background: white;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 8px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+button {
+  background: #1e7e34;
+  color: white;
+  border: none;
+  padding: 7px 14px;
+  margin-top: 8px;
+  border-radius: 5px;
+}
+.pending { background: #f0ad4e; }
+.accepted { background: #2c5aa0; }
+.completed { background: #5cb85c; }
+
+/* Center the card */
+.card {
+  max-width: 800px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;   /* 🔥 important */
+  margin-top: 20px;
+}
+
+thead {
+  background: #f5f7fa;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: center;          /* 🔥 aligns everything */
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 15px;
+}
+
+th {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Status badge */
+.badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  display: inline-block;
+  min-width: 100px;            /* 🔥 equal width */
+}
+
+/* Status colors */
+.pending { background: #f0ad4e; }
+.accepted { background: #2c5aa0; }
+.completed { background: #5cb85c; }
+
+/* Heading */
+.card h3 {
+  color: #1f4fa3;
+  margin-bottom: 10px;
+}

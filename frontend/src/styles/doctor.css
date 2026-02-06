@@ -1,0 +1,51 @@
+.badge {
+  padding: 5px 10px;
+  border-radius: 12px;
+  color: white;
+  font-size: 12px;
+}
+
+.accepted {
+  background: #2c5aa0;
+}
+
+.completed {
+  background: #5cb85c;
+}
+.appointment-box {
+  border: 1px solid #eee;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.complete-btn {
+  background: #5cb85c;
+  margin-top: 10px;
+}
+.complete-btn:hover {
+  background: #449d44;
+}
+.appointment-box {
+  border: 1px solid #eee;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  background: #f9fbff;
+  max-width: 600px;      /* increased width */
+  width: 100%;            /* responsive */
+  margin-left: auto;
+  margin-right: auto;     /* center the card */
+}
+.appointment-box input,
+.appointment-box textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}

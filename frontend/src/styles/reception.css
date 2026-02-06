@@ -1,0 +1,255 @@
+@import "./dashboard.css";
+@import "./auth.css";
+
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: white;
+}
+
+.REQUESTED {
+  background: orange;
+}
+
+.ACCEPTED {
+  background: green;
+}
+
+.REJECTED {
+  background: red;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  margin-right: 6px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+.accept {
+  background: #28a745;
+}
+
+.reject {
+  background: #dc3545;
+}
+
+.accept:hover {
+  background: #1e7e34;
+}
+
+.reject:hover {
+  background: #b02a37;
+}
+.request-box {
+  border: 1px solid #eee;
+  padding: 15px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+}
+
+.accept {
+  background: #5cb85c;
+  margin-right: 10px;
+}
+
+.reject {
+  background: #d9534f;
+}
+.dashboard-actions {
+  display: flex;
+      /* vertical */
+  align-items: center;           /* center horizontally */
+  justify-content: center;       /* center vertically */
+  gap: 30px;
+  padding: 60px 0;
+   margin-top: 60px;
+}
+
+/* Card styling exactly like role selection */
+.action-card {
+  width: 360px;
+  padding: 35px;
+  background: #ffffff;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.action-card h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f4fa3;
+}
+
+/* Hover effect */
+.action-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Register patient card */
+.card {
+  width: 800px;
+  background: #ffffff;
+  padding: 30px;
+  margin: 80px auto;          /* center + move down */
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+
+  display: flex;
+  flex-direction: column;    /* 🔥 one by one */
+  gap: 15px;
+}
+
+.card h3 {
+  margin-bottom: 20px;
+  color: #1f4fa3;
+}
+
+/* Inputs */
+.card input {
+  width: 100%;
+  padding: 12px;
+  font-size: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+/* Button */
+.card button {
+  width: 150px;
+  padding: 10px;
+  margin-top: 15px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #1e7e34;
+}
+.select-large {
+  padding: 8px 12px;       /* increases height and horizontal spacing */
+  font-size: 16px;          /* makes text bigger */
+  border-radius: 5px;       /* slightly rounded edges */
+  border: 1px solid #ccc;   /* light border */
+  width: 100%;              /* take full width of parent container */
+  box-sizing: border-box;   /* ensures padding doesn't break width */
+  margin-bottom: 10px;      /* spacing from next input */
+}
+/* Make inputs and dropdown consistent */
+input, select {
+  padding: 8px 12px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  color: #6c757d;  /* same gray color as placeholders */
+}
+
+/* Placeholder text for inputs */
+input::placeholder {
+  color: #6c757d;
+}
+
+/* Dropdown placeholder color */
+select option[value=""] {
+  color: #6c757d;
+  font-weight: normal;
+}
+
+/* Selected options text */
+select {
+  color: #495057;  /* darker gray for selected option */
+  font-weight: normal;
+}
+
+/* Make font consistent across options */
+select option {
+  color: #495057;  /* all options text color */
+}
+.table-container {
+  width: 90%;
+  margin: 40px auto;
+}
+
+.table-container h3 {
+  margin-bottom: 15px;
+  color: #1f4fa3;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+th {
+  background: #1f4fa3;
+  color: white;
+  padding: 12px;
+  text-align: center;
+}
+
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+  background: #f5f5f5;
+}
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.form-row input,
+.form-row select {
+  padding: 8px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Button spacing */
+.card button {
+  margin-top: 10px;
+  padding: 8px 16px;
+}
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+}
+.table-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;              /* space between title & search */
+  margin-bottom: 15px;
+}
+
+.table-header h3 {
+  margin: 0;
+}
+
+.search-box {
+  width: 250px;
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+

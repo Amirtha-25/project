@@ -1,0 +1,76 @@
+DROP DATABASE IF EXISTS login_db;
+CREATE DATABASE login_db;
+USE login_db;
+
+-- ==============================
+-- ADMIN
+-- ==============================
+CREATE TABLE admin (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) UNIQUE NOT NULL,
+    password VARCHAR(100) NOT NULL
+);
+
+INSERT INTO admin (username, password)
+VALUES ('admin', 'admin123');
+
+-- ==============================
+-- RECEPTIONIST
+-- ==============================
+
+
+CREATE TABLE receptionists (
+    receptionist_id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100),
+    age INT,
+    gender VARCHAR(10),
+    phone VARCHAR(15) UNIQUE NOT NULL,
+    password VARCHAR(100) NOT NULL,
+    active BOOLEAN DEFAULT TRUE
+);
+
+
+-- ==============================
+-- PATIENT
+-- ==============================
+CREATE TABLE patient (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    password VARCHAR(100) NOT NULL,
+    name VARCHAR(100),
+    age INT,
+    gender VARCHAR(10),
+    phone VARCHAR(15) UNIQUE NOT NULL,
+    active BOOLEAN DEFAULT TRUE
+);
+
+-- ==============================
+-- DOCTOR
+-- ==============================
+CREATE TABLE doctors (
+    doctor_id INT PRIMARY KEY,   -- ADMIN generates this
+    doctor_name VARCHAR(100),
+    specialist VARCHAR(100),
+    department VARCHAR(100),
+    password VARCHAR(50),
+    active BOOLEAN DEFAULT TRUE
+);
+
+-- ==============================
+-- APPOINTMENTS
+-- ==============================
+CREATE TABLE appointments (
+    appointment_id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    doctor_id INT,
+    patient_id BIGINT,
+    department VARCHAR(100),
+    date DATE,
+    time VARCHAR(20),
+    status ENUM('REQUESTED','ACCEPTED','COMPLETED') NOT NULL,
+    diagnosis VARCHAR(255),
+
+    FOREIGN KEY (doctor_id) REFERENCES doctors(doctor_id),
+    FOREIGN KEY (patient_id) REFERENCES patient(id)
+);
+
+
+
